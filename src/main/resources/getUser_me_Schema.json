@@ -1,0 +1,192 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "profile_picture_url": {
+      "type": "null"
+    },
+    "first_name": {
+      "type": "string"
+    },
+    "middle_name": {
+      "type": ["string", "null"]
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "gender": {
+      "type": "string",
+      "enum": ["MALE", "FEMALE", "OTHER"]
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date"
+    },
+    "kyc_verified": {
+      "type": "boolean"
+    },
+    "banking_platform_id": {
+      "type": "string"
+    },
+    "survey_completion": {
+      "type": "null"
+    },
+    "user_data_collected": {
+      "type": "boolean"
+    },
+    "is_wrib_biz_recommended": {
+      "type": "null"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "sanction_state": {
+      "type": "null"
+    },
+    "phone_number": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["PERSONAL", "BUSINESS"]
+    },
+    "payment_methods": {
+      "type": "array",
+      "items": {}
+    },
+    "security_question": {
+      "type": "null"
+    },
+    "status": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["ACTIVE", "INACTIVE", "PENDING"]
+        },
+        "reason": {
+          "type": "null"
+        },
+        "expiration": {
+          "type": "null"
+        }
+      },
+      "required": ["status", "reason", "expiration"]
+    },
+    "group_id": {
+      "type": "null"
+    },
+    "ref_eligible": {
+      "type": "boolean"
+    },
+    "pending_reward": {
+      "type": "null"
+    },
+    "email_status": {
+      "type": "null"
+    },
+    "savings_state": {
+      "type": ["string", "null"],
+      "enum": ["NOT_ELIGIBLE", "ELIGIBLE", null]
+    },
+    "wrib_biz_state": {
+      "type": "string",
+      "enum": ["ELIGIBLE", "NOT_ELIGIBLE"]
+    },
+    "resubmission_grace_start_time": {
+      "type": "null"
+    },
+    "survey_state": {
+      "type": "string",
+      "enum": ["NOT_COMPLETED", "COMPLETED"]
+    },
+    "completed_loans": {
+      "type": "integer"
+    },
+    "kyc_status": {
+      "type": "string",
+      "enum": ["success", "failure", "pending"]
+    },
+    "kyc_duplicate_reason": {
+      "type": "null"
+    },
+    "opt_action": {
+      "type": "string",
+      "enum": ["opt_in", "opt_out"]
+    },
+    "excluded_activities_status": {
+      "type": "string",
+      "enum": ["unfilled", "filled"]
+    },
+    "kyc_validation_failure_reason": {
+      "type": "null"
+    },
+    "wrib_biz_partner": {
+      "type": "null"
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "is_savings_enabled": {
+          "type": "boolean"
+        },
+        "is_wrib_biz_enabled": {
+          "type": "boolean"
+        },
+        "is_wrib_biz_recommended": {
+          "type": "null"
+        },
+        "wrib_biz_partner": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "is_savings_enabled",
+        "is_wrib_biz_enabled",
+        "is_wrib_biz_recommended",
+        "wrib_biz_partner"
+      ]
+    }
+  },
+  "required": [
+    "profile_picture_url",
+    "first_name",
+    "middle_name",
+    "last_name",
+    "gender",
+    "date_of_birth",
+    "kyc_verified",
+    "banking_platform_id",
+    "survey_completion",
+    "user_data_collected",
+    "is_wrib_biz_recommended",
+    "email",
+    "sanction_state",
+    "phone_number",
+    "id",
+    "type",
+    "payment_methods",
+    "security_question",
+    "status",
+    "group_id",
+    "ref_eligible",
+    "pending_reward",
+    "email_status",
+    "savings_state",
+    "wrib_biz_state",
+    "resubmission_grace_start_time",
+    "survey_state",
+    "completed_loans",
+    "kyc_status",
+    "kyc_duplicate_reason",
+    "opt_action",
+    "excluded_activities_status",
+    "kyc_validation_failure_reason",
+    "wrib_biz_partner",
+    "flags"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "email": "{{email}}",
+  "user_data_collected": true,
+  "business_transition_documents_state": {
+    "idempotency_key": "string",
+    "type": "Form A & Certificate of Registration",
+    "form_a_page_1": "ACCEPTED",
+    "form_a_page_2": "ACCEPTED",
+    "form_a_page_3": "ACCEPTED",
+    "form_3_page_1": "ACCEPTED",
+    "form_3_page_2": "ACCEPTED",
+    "form_3_page_3": "ACCEPTED",
+    "form_3_page_4": "ACCEPTED",
+    "coi": "ACCEPTED",
+    "cor": "ACCEPTED",
+    "op": "ACCEPTED"
+  },
+  "transition_state": "not_started"
+}

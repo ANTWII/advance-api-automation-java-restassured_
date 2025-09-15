@@ -1,0 +1,7 @@
+{
+  "title": "{{title}}",
+  "default": "{{default}}",
+  "archived": "{{archived}}",
+  "archived_at": "{{archived_at}}",
+  "owner_name": "{{owner_name}}"
+}

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="wrib Ghana API Test Suite" >
+    <groups>
+        <run>
+            <include name="smoke"/>
+            <include name="regression"/>
+
+        </run>
+    </groups>
+    <parameter name="environment" value="stg" />
+    <parameter name="country" value="ug" />
+    <parameter name="loanlevel" value="L2" />
+
+
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+        <listener class-name="utilities.RetryListener"/>
+        <listener class-name="utilities.LogListener"/>
+        <listener class-name="utilities.BaseConfigListener"/>
+        <listener class-name="utilities.ConsolidatedSlackNotifier"/>
+
+
+    </listeners>
+
+
+    <test verbose="2" preserve-order="true" name="User management services api tests" >
+
+        <classes>
+
+            <class name="test.user_management_service.OtpTests"/>
+            <class name="test.user_management_service.QuestionTests"/>
+            <class name="test.user_management_service.DataCollectionTests"/>
+            <class name="test.user_management_service.UsersTests"/>
+            <class name="test.user_management_service.NotificationTests"/>
+            <class name="test.user_management_service.USSDTests"/>
+            <class name="test.user_management_service.KycTests"/>
+            <class name="test.user_management_service.ChangePinCodeTests"/>
+            <class name="test.user_management_service.Auth_PincodeTests"/>
+            <class name="test.user_management_service.SurveyTests"/>
+            <class name="test.user_management_service.ScoreTests"/>
+            <class name="test.user_management_service.ResourcesTest"/>
+            <class name="test.user_management_service.PaymentMethodTests"/>
+            <class name="test.user_management_service.ReferralTests"/>
+
+
+
+        </classes>
+    </test>
+
+    <test verbose="2" preserve-order="true" name="Banking services api tests" >
+
+        <classes>
+            <class name="test.banking_service.LoansTests"/>
+        </classes>
+    </test>
+
+    <test verbose="2" preserve-order="true" name="Topup services api tests" >
+
+        <classes>
+            <class name="test.topup_service.topupTypeTests"/>
+
+        </classes>
+    </test>
+</suite>

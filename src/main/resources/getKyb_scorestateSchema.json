@@ -1,0 +1,159 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/document"
+      }
+    }
+  },
+  "required": [
+    "documents"
+  ],
+  "definitions": {
+    "document": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "document_name": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "details": {
+          "$ref": "#/definitions/details"
+        },
+        "rejection_reason": {
+          "type": "null"
+        },
+        "content": {
+          "$ref": "#/definitions/content"
+        }
+      },
+      "required": [
+        "user_id",
+        "document_name",
+        "status",
+        "details",
+        "rejection_reason",
+        "content"
+      ]
+    },
+    "details": {
+      "type": "object",
+      "properties": {
+        "categories_details": {
+          "type": "array",
+          "items": {}
+        },
+        "user_facing_category": {
+          "type": "string"
+        },
+        "pages_info": {
+          "$ref": "#/definitions/pages_info"
+        },
+        "document_name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "example_document_url": {
+          "type": ["string", "null"]
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "instructions": {
+          "type": "array",
+          "items": {}
+        },
+        "supported_file_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "max_file_size_mb": {
+          "type": "integer"
+        },
+        "is_introduction_doc": {
+          "type": "boolean"
+        },
+        "version": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "categories_details",
+        "user_facing_category",
+        "pages_info",
+        "document_name",
+        "description",
+        "example_document_url",
+        "requirements",
+        "instructions",
+        "supported_file_types",
+        "max_file_size_mb",
+        "is_introduction_doc",
+        "version"
+      ]
+    },
+    "pages_info": {
+      "type": "object",
+      "properties": {
+        "min_number_of_pages": {
+          "type": "integer"
+        },
+        "max_number_of_pages": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "min_number_of_pages",
+        "max_number_of_pages"
+      ]
+    },
+    "content": {
+      "type": "object",
+      "properties": {
+        "pages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/page"
+          }
+        }
+      },
+      "required": [
+        "pages"
+      ]
+    },
+    "page": {
+      "type": "object",
+      "properties": {
+        "page_number": {
+          "type": "integer"
+        },
+        "url": {
+          "type": "string"
+        },
+        "extension": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "page_number",
+        "url",
+        "extension"
+      ]
+    }
+  }
+}

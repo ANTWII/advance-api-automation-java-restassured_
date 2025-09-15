@@ -1,0 +1,182 @@
+{
+  "address_details": {
+    "province": [
+      {
+        "Central": {
+          "district": [
+            "Chibombo District",
+            "Chisamba District",
+            "Chitambo District",
+            "Kabwe District",
+            "Kapiri Mposhi District",
+            "Luano District",
+            "Mkushi District",
+            "Mumbwa District",
+            "Ngabwe District",
+            "Serenje District",
+            "Shibuyunji District"
+          ]
+        }
+      },
+      {
+        "Copperbelt": {
+          "district": [
+            "Chililabombwe District",
+            "Chingola District",
+            "Kalulushi District",
+            "Kitwe District",
+            "Luanshya District",
+            "Lufwanyama District",
+            "Masaiti District",
+            "Mpongwe District",
+            "Mufulira District",
+            "Ndola District"
+          ]
+        }
+      },
+      {
+        "Eastern": {
+          "district": [
+            "Chadiza District",
+            "Chama District",
+            "Chasefu District",
+            "Chipangali District",
+            "Chipata District",
+            "Kasenengwa District",
+            "Katete District",
+            "Lumezi District",
+            "Lundazi District",
+            "Lusangazi District",
+            "Mambwe District",
+            "Nyimba District",
+            "Petauke District",
+            "Sinda District",
+            "Vubwi District"
+          ]
+        }
+      },
+      {
+        "Luapula": {
+          "district": [
+            "Chembe District",
+            "Chiengi District",
+            "Chifunabuli District",
+            "Chipili District",
+            "Kawambwa District",
+            "Lunga District",
+            "Mansa District",
+            "Milenge District",
+            "Mwansabombwe District",
+            "Mwense District",
+            "Nchelenge District",
+            "Samfya District"
+          ]
+        }
+      },
+      {
+        "Lusaka": {
+          "district": [
+            "Chilanga District",
+            "Chongwe District",
+            "Kafue District",
+            "Luangwa District",
+            "Lusaka District",
+            "Rufunsa District"
+          ]
+        }
+      },
+      {
+        "Muchinga": {
+          "district": [
+            "Chinsali District",
+            "Isoka District",
+            "Mafinga District",
+            "Mpika District",
+            "Nakonde District",
+            "Shiwang'andu District",
+            "Kanchibiya District",
+            "Lavushimanda District"
+          ]
+        }
+      },
+      {
+        "Northern": {
+          "district": [
+            "Kasama District",
+            "Chilubi District",
+            "Kaputa District",
+            "Luwingu District",
+            "Mbala District",
+            "Mporokoso District",
+            "Mpulungu District",
+            "Mungwi District",
+            "Nsama District",
+            "Lupososhi District",
+            "Lunte District",
+            "Senga Hill District"
+          ]
+        }
+      },
+      {
+        "North-Western": {
+          "district": [
+            "Chavuma District",
+            "Ikelenge District",
+            "Kabompo District",
+            "Kalumbila District",
+            "Kasempa District",
+            "Manyinga District",
+            "Mufumbwe District",
+            "Mushindamo District",
+            "Mwinilunga District",
+            "Solwezi District",
+            "Zambezi District"
+          ]
+        }
+      },
+      {
+        "Southern": {
+          "district": [
+            "Chikankata District",
+            "Chirundu District",
+            "Choma District",
+            "Gwembe District",
+            "Itezhi-Tezhi District",
+            "Kalomo District",
+            "Kazungula District",
+            "Livingstone District",
+            "Mazabuka District",
+            "Monze District",
+            "Namwala District",
+            "Pemba District",
+            "Siavonga District",
+            "Sinazongwe District",
+            "Zimba District"
+          ]
+        }
+      },
+      {
+        "Western": {
+          "district": [
+            "Kalabo District",
+            "Kaoma District",
+            "Limulunga District",
+            "Luampa District",
+            "Lukulu District",
+            "Mitete District",
+            "Mongu District",
+            "Mulobezi District",
+            "Mwandi District",
+            "Nalolo District",
+            "Nkeyema District",
+            "Senanga District",
+            "Sesheke District",
+            "Shangombo District",
+            "Sikongo District",
+            "Sioma District"
+          ]
+        }
+      }
+    ]
+  }
+}

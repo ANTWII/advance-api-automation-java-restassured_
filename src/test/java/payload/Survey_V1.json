@@ -1,0 +1,29 @@
+{
+  "alternate_phone_number": "{{alternate_phone_number}}",
+  "email": "{{email}}",
+  "marital_status": "{{marital_status}}",
+  "home_owner": "{{home_owner}}",
+  "dependents": "{{dependents}}",
+  "monthly_income": "{{monthly_income}}",
+  "main_income_source": "{{main_income_source}}",
+  "company": "{{company}}",
+  "position": "{{position}}",
+  "employed_length": "{{employed_length}}",
+  "other_income_source": "{{other_income_source}}",
+  "enrolled_to_school": "{{enrolled_to_school}}",
+  "industry": "{{industry}}",
+  "heard_about_us": "{{heard_about_us}}",
+  "references": {
+    "reference_1_name": "{{reference_1_name}}",
+    "reference_1_phone": "{{reference_1_phone}}",
+    "reference_1_relations": "{{reference_1_relations}}",
+    "reference_2_name": "{{reference_2_name}}",
+    "reference_2_phone": "{{reference_2_phone}}",
+    "reference_2_relations": "{{reference_2_relations}}",
+    "reference_3_name": "{{reference_3_name}}",
+    "reference_3_phone": "{{reference_3_phone}}",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              "reference_3_relations": "string"
+  },
+  "settlement_period": "{{settlement_period}}",
+  "physical_disabilities": "{{physical_disabilities}}"
+}

@@ -1,0 +1,184 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "address_details": {
+      "type": "object",
+      "properties": {
+        "address_line_1": {
+          "type": "string"
+        },
+        "zip_code": {
+          "type": ["string", "null"]
+        },
+        "city": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "address_line_1",
+        "zip_code",
+        "city"
+      ]
+    },
+    "full_address_details": {
+      "type": "object",
+      "properties": {
+        "region": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string"
+        },
+        "street": {
+          "type": "string"
+        },
+        "zip_code": {
+          "type": "null"
+        },
+        "zipcode": {
+          "type": ["string", "null"]
+        },
+        "country": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "region",
+        "location",
+        "street",
+        "zip_code",
+        "zipcode",
+        "country",
+        "version"
+      ]
+    },
+    "personal_details": {
+      "type": "object",
+      "properties": {
+        "first_name": {
+          "type": "string"
+        },
+        "middle_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "gender": {
+          "type": "string"
+        },
+        "date_of_birth": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "first_name",
+        "middle_name",
+        "last_name",
+        "gender",
+        "date_of_birth"
+      ]
+    },
+    "status": {
+      "type": ["string", "null"]
+    },
+    "country_fields": {
+      "type": "object",
+      "properties": {
+        "ghana_card": {
+          "type": ["string", "null"]
+        }
+      },
+      "required": [
+        "ghana_card"
+      ]
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "files": {
+      "type": "object",
+      "properties": {
+        "ID": {
+          "type": "object",
+          "properties": {
+            "uploaded": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "uploaded"
+          ]
+        },
+        "SELFIE": {
+          "type": "object",
+          "properties": {
+            "uploaded": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "uploaded"
+          ]
+        },
+        "ID_FRONT": {
+          "type": "object",
+          "properties": {
+            "uploaded": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "uploaded"
+          ]
+        },
+        "ID_BACK": {
+          "type": "object",
+          "properties": {
+            "uploaded": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "uploaded"
+          ]
+        }
+      },
+      "required": [
+        "ID",
+        "SELFIE",
+        "ID_FRONT",
+        "ID_BACK"
+      ]
+    },
+    "updated_timestamp": {
+      "type": "number"
+    },
+    "status_updated_timestamp": {
+      "type": ["number", "null"]
+    }
+  },
+  "required": [
+    "address_details",
+    "full_address_details",
+    "personal_details",
+    "status",
+    "country_fields",
+    "user_id",
+    "country",
+    "id",
+    "files",
+    "updated_timestamp",
+    "status_updated_timestamp"
+  ]
+}

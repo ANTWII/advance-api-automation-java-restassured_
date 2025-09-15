@@ -1,0 +1,310 @@
+{
+  "$schema": "https://json-schema.org/draft/2019-09/schema",
+  "$id": "http://example.com/example.json",
+  "type": "object",
+  "default": {},
+  "title": "Root Schema",
+  "required": [
+    "address_details",
+    "personal_details",
+    "country_fields",
+    "user_id",
+    "country",
+    "id",
+    "files"
+  ],
+  "properties": {
+    "address_details": {
+      "type": "object",
+      "default": {},
+      "title": "The address_details Schema",
+      "required": [
+        "address_line_1",
+        "zip_code",
+        "city"
+      ],
+      "properties": {
+        "address_line_1": {
+          "type": "string",
+          "default": "",
+          "title": "The address_line_1 Schema",
+          "examples": [
+            "Cartwright Via"
+          ]
+        },
+        "zip_code": {
+          "type": "string",
+          "default": "",
+          "title": "The zip_code Schema",
+          "examples": [
+            "Afghanistan"
+          ]
+        },
+        "city": {
+          "type": "string",
+          "default": "",
+          "title": "The city Schema",
+          "examples": [
+            "Graigton"
+          ]
+        }
+      },
+      "examples": [{
+        "address_line_1": "Cartwright Via",
+        "zip_code": "Afghanistan",
+        "city": "Graigton"
+      }]
+    },
+    "personal_details": {
+      "type": "object",
+      "default": {},
+      "title": "The personal_details Schema",
+      "required": [
+        "first_name",
+        "middle_name",
+        "last_name",
+        "gender",
+        "date_of_birth"
+      ],
+      "properties": {
+        "first_name": {
+          "type": "string",
+          "default": "",
+          "title": "The first_name Schema",
+          "examples": [
+            "Bart"
+          ]
+        },
+        "middle_name": {
+          "type": "string",
+          "default": "",
+          "title": "The middle_name Schema",
+          "examples": [
+            "Mack"
+          ]
+        },
+        "last_name": {
+          "type": "string",
+          "default": "",
+          "title": "The last_name Schema",
+          "examples": [
+            "Schultz"
+          ]
+        },
+        "gender": {
+          "type": "string",
+          "default": "",
+          "title": "The gender Schema",
+          "examples": [
+            "FEMALE"
+          ]
+        },
+        "date_of_birth": {
+          "type": "string",
+          "default": "",
+          "title": "The date_of_birth Schema",
+          "examples": [
+            "1960-12-09"
+          ]
+        }
+      },
+      "examples": [{
+        "first_name": "Bart",
+        "middle_name": "Mack",
+        "last_name": "Schultz",
+        "gender": "FEMALE",
+        "date_of_birth": "1960-12-09"
+      }]
+    },
+    "country_fields": {
+      "type": "object",
+      "default": {},
+      "title": "The country_fields Schema",
+      "required": [
+        "ghana_card"
+      ],
+      "properties": {
+        "ghana_card": {
+          "type": "string",
+          "default": "",
+          "title": "The ghana_card Schema",
+          "examples": [
+            "GHA-380208266-9"
+          ]
+        }
+      },
+      "examples": [{
+        "ghana_card": "GHA-380208266-9"
+      }]
+    },
+    "user_id": {
+      "type": "string",
+      "default": "",
+      "title": "The user_id Schema",
+      "examples": [
+        "655a166353de445afad66a9a"
+      ]
+    },
+    "country": {
+      "type": "string",
+      "default": "",
+      "title": "The country Schema",
+      "examples": [
+        "GH"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "default": "",
+      "title": "The id Schema",
+      "examples": [
+        "655a166b53de445afad66a9e"
+      ]
+    },
+    "files": {
+      "type": "object",
+      "default": {},
+      "title": "The files Schema",
+      "required": [
+        "ID",
+        "SELFIE",
+        "ID_FRONT",
+        "ID_BACK"
+      ],
+      "properties": {
+        "ID": {
+          "type": "object",
+          "default": {},
+          "title": "The ID Schema",
+          "required": [
+            "uploaded"
+          ],
+          "properties": {
+            "uploaded": {
+              "type": "boolean",
+              "default": false,
+              "title": "The uploaded Schema",
+              "examples": [
+                true
+              ]
+            }
+          },
+          "examples": [{
+            "uploaded": true
+          }]
+        },
+        "SELFIE": {
+          "type": "object",
+          "default": {},
+          "title": "The SELFIE Schema",
+          "required": [
+            "uploaded"
+          ],
+          "properties": {
+            "uploaded": {
+              "type": "boolean",
+              "default": false,
+              "title": "The uploaded Schema",
+              "examples": [
+                true
+              ]
+            }
+          },
+          "examples": [{
+            "uploaded": true
+          }]
+        },
+        "ID_FRONT": {
+          "type": "object",
+          "default": {},
+          "title": "The ID_FRONT Schema",
+          "required": [
+            "uploaded"
+          ],
+          "properties": {
+            "uploaded": {
+              "type": "boolean",
+              "default": false,
+              "title": "The uploaded Schema",
+              "examples": [
+                true
+              ]
+            }
+          },
+          "examples": [{
+            "uploaded": true
+          }]
+        },
+        "ID_BACK": {
+          "type": "object",
+          "default": {},
+          "title": "The ID_BACK Schema",
+          "required": [
+            "uploaded"
+          ],
+          "properties": {
+            "uploaded": {
+              "type": "boolean",
+              "default": false,
+              "title": "The uploaded Schema",
+              "examples": [
+                true
+              ]
+            }
+          },
+          "examples": [{
+            "uploaded": true
+          }]
+        }
+      },
+      "examples": [{
+        "ID": {
+          "uploaded": true
+        },
+        "SELFIE": {
+          "uploaded": true
+        },
+        "ID_FRONT": {
+          "uploaded": true
+        },
+        "ID_BACK": {
+          "uploaded": true
+        }
+      }]
+    }
+  },
+  "examples": [{
+    "address_details": {
+      "address_line_1": "Cartwright Via",
+      "zip_code": "Afghanistan",
+      "city": "Graigton"
+    },
+    "personal_details": {
+      "first_name": "Bart",
+      "middle_name": "Mack",
+      "last_name": "Schultz",
+      "gender": "FEMALE",
+      "date_of_birth": "1960-12-09"
+    },
+    "country_fields": {
+      "ghana_card": "GHA-380208266-9"
+    },
+    "user_id": "655a166353de445afad66a9a",
+    "country": "GH",
+    "id": "655a166b53de445afad66a9e",
+    "files": {
+      "ID": {
+        "uploaded": true
+      },
+      "SELFIE": {
+        "uploaded": true
+      },
+      "ID_FRONT": {
+        "uploaded": true
+      },
+      "ID_BACK": {
+        "uploaded": true
+      }
+    }
+  }]
+}

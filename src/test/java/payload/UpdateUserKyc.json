@@ -1,0 +1,22 @@
+{
+  "id":  "{{id}}",
+  "user_id": "{{user_id}}",
+  "country":"{{country}}",
+  "address_details": {
+    "address_line_1": "{{address_line_1}}",
+"zip_code": "{{zip_code}}",
+"city": "{{city}}"
+},
+
+"personal_details": {
+"first_name": "{{first_name}}",
+"middle_name":"{{middle_name}}" ,
+"last_name":"{{last_name}}" ,
+"gender": "{{gender}}",
+"date_of_birth": "{{date_of_birth}}"
+},
+
+"country_fields": {
+"ghana_card": "{{ghana_card}}"
+}
+}

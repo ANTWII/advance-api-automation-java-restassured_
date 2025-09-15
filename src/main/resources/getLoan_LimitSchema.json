@@ -1,0 +1,195 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "default_loan_amount": {
+      "type": "number",
+      "description": "The default amount offered for loans in local currency"
+    },
+    "min_loan_amount": {
+      "type": "number",
+      "description": "The minimum allowed loan amount in local currency"
+    },
+    "max_loan_amount": {
+      "type": "number",
+      "description": "The maximum allowed loan amount in local currency"
+    },
+    "commitment_fee_rate": {
+      "type": ["number", "null"],
+      "description": "The commitment fee rate as a percentage, can be null if no commitment fee applies"
+    },
+    "default_repay_days": {
+      "type": "integer",
+      "description": "The default number of days until repayment is due"
+    },
+    "min_repay_days": {
+      "type": "integer",
+      "description": "The minimum allowed number of days until repayment"
+    },
+    "max_repay_days": {
+      "type": "integer",
+      "description": "The maximum allowed number of days until repayment"
+    },
+    "interest_rate": {
+      "type": "number",
+      "description": "The interest rate applied to the loan"
+    },
+    "currency": {
+      "type": "object",
+      "properties": {
+        "currency_code": {
+          "type": "string",
+          "enum": ["GHS", "UGX","ZMW"],
+          "description": "The ISO currency code"
+        },
+        "default_fraction_digits": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2,
+          "description": "The number of decimal places typically used with this currency"
+        },
+        "numeric_code": {
+          "type": "integer",
+          "description": "The numeric currency code as an integer"
+        },
+        "numeric_code_as_string": {
+          "type": "string",
+          "description": "The numeric currency code as a string"
+        },
+        "symbol": {
+          "type": "string",
+          "description": "The currency symbol"
+        },
+        "display_name": {
+          "type": "string",
+          "description": "The human-readable name of the currency"
+        }
+      },
+      "required": ["currency_code", "default_fraction_digits", "numeric_code", "numeric_code_as_string", "symbol", "display_name"],
+      "description": "Information about the currency used for the loan"
+    },
+    "administration_fee": {
+      "type": "number",
+      "description": "The administrative fee charged for the loan in local currency"
+    },
+    "penalty_fee": {
+      "type": "number",
+      "description": "The fee charged for late payments in local currency"
+    },
+    "penalty_rate": {
+      "type": "number",
+      "description": "The interest rate applied to late payments"
+    },
+    "installments_count": {
+      "type": "integer",
+      "description": "The number of installments for this loan"
+    },
+    "min_installments": {
+      "type": "integer",
+      "description": "The minimum number of allowed installments"
+    },
+    "max_installments": {
+      "type": "integer",
+      "description": "The maximum number of allowed installments"
+    },
+    "default_installments": {
+      "type": "integer",
+      "description": "The default number of installments"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "The name of the loan product"
+    },
+    "product_type": {
+      "type": "string",
+      "enum": ["PERSONAL", "wrib_BIZ"],
+      "description": "The type of loan product"
+    },
+    "client_type": {
+      "type": ["string", "null"],
+      "description": "The type of client this loan is for, can be null"
+    },
+    "default_repay_date": {
+      "type": "string",
+      "format": "date",
+      "description": "The default date when repayment is due (ISO format)"
+    },
+    "min_repay_date": {
+      "type": "string",
+      "format": "date",
+      "description": "The earliest possible repayment date (ISO format)"
+    },
+    "max_repay_date": {
+      "type": "string",
+      "format": "date",
+      "description": "The latest possible repayment date (ISO format)"
+    },
+    "suggested_repay_dates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "date"
+      },
+      "description": "List of suggested repayment dates (ISO format)"
+    },
+    "forbidden_repay_dates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "date"
+      },
+      "description": "List of dates when repayment is not possible (ISO format)"
+    },
+    "is_control_group": {
+      "type": "boolean",
+      "description": "Indicates if this loan offer is part of a control group for testing or analysis"
+    },
+    "max_ladder_amount": {
+      "type": "number",
+      "description": "The maximum loan amount a client can progress to over time in local currency"
+    },
+    "max_biz_ladder_amount": {
+      "type": ["number", "null"],
+      "description": "The maximum wribbiz loan amount a client can progress to over time in local currency"
+    },
+
+    "loan_adjustment_rate": {
+      "type": ["number", "null"],
+      "description": "Rate for loan adjustments if applicable"
+
+    },
+    "third_party_fee": {
+      "type": ["number", "null"],
+      "description": "Third party fees if applicable"
+    }
+  },
+  "required": [
+    "default_loan_amount",
+    "min_loan_amount",
+    "max_loan_amount",
+    "commitment_fee_rate",
+    "default_repay_days",
+    "min_repay_days",
+    "max_repay_days",
+    "interest_rate",
+    "currency",
+    "administration_fee",
+    "penalty_fee",
+    "penalty_rate",
+    "installments_count",
+    "min_installments",
+    "max_installments",
+    "default_installments",
+    "product_name",
+    "product_type",
+    "default_repay_date",
+    "min_repay_date",
+    "max_repay_date",
+    "suggested_repay_dates",
+    "forbidden_repay_dates",
+    "is_control_group",
+    "max_ladder_amount",
+    "max_biz_ladder_amount"
+  ],
+  "additionalProperties": false
+}

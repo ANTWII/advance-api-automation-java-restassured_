@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SAVINGS SERVICES API Test Suite">
+
+    <parameter name="environment" value="${ENVIRONMENT}" />
+    <parameter name="country" value="${COUNTRY}" />
+    <parameter name="loanlevel" value="${LOANLEVEL}" />
+
+
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+        <listener class-name="utilities.RetryListener"/>
+        <listener class-name="utilities.LogListener"/>
+        <listener class-name="utilities.BaseConfigListener"/>
+        <listener class-name="utilities.ConsolidatedSlackNotifier"/>
+
+
+    </listeners>
+
+    <test verbose="2" preserve-order="true" name="User management services api tests" >
+
+        <groups>
+            <run>
+                <include name="init"/>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+
+
+            <class name="test.user_management_service.OtpTests"/>
+            <class name="test.user_management_service.QuestionTests"/>
+            <class name="test.user_management_service.DataCollectionTests"/>
+            <class name="test.user_management_service.UsersTests"/>
+            <class name="test.user_management_service.NotificationTests"/>
+            <class name="test.user_management_service.USSDTests"/>
+            <class name="test.user_management_service.KycTests"/>
+            <class name="test.user_management_service.ChangePinCodeTests"/>
+            <class name="test.user_management_service.Auth_PincodeTests"/>
+            <class name="test.user_management_service.SurveyTests"/>
+            <class name="test.user_management_service.ScoreTests"/>
+            <class name="test.user_management_service.ResourcesTest"/>
+            <class name="test.user_management_service.PaymentMethodTests"/>
+
+
+        </classes>
+    </test>
+
+    <test verbose="2" preserve-order="true" name="Savings services api tests" >
+
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+
+            </run>
+        </groups>
+        <classes>
+            <class name="test.savings_service.SavingsTests"/>
+        </classes>
+    </test>
+
+
+</suite>

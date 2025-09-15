@@ -1,0 +1,26 @@
+{
+  "id":  "{{id}}",
+  "user_id": "{{user_id}}",
+  "country": "{{country}}",
+  "address_details": {
+    "district": "{{district}}",
+    "county":"{{county}}",
+    "sub_county": "{{sub_county}}",
+    "parish": "{{parish}}",
+    "village": "{{village}}",
+    "street":"{{street}}",
+    "building": "{{building}}",
+    "room":"{{room}}"
+  },
+  "personal_details": {
+    "first_name":"{{first_name}}",
+    "middle_name":"{{middle_name}}",
+    "last_name":"{{last_name}}",
+    "gender": "{{gender}}",
+    "date_of_birth":"{{date_of_birth}}"
+  },
+  "country_fields": {
+    "nin": "{{nin}}",
+    "uganda_id": "{{uganda_id}}"
+  }
+}

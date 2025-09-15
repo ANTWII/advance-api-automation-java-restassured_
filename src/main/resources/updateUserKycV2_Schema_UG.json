@@ -1,0 +1,204 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "address_details": {
+      "type": "object",
+      "properties": {
+        "address_line_1": {
+          "type": "string"
+        },
+        "zip_code": {
+          "type":["string", "null"]
+        },
+        "city": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "address_line_1",
+        "zip_code",
+        "city"
+      ]
+    },
+    "full_address_details": {
+      "type": "object",
+      "properties": {
+        "district": {
+          "type": "string"
+        },
+        "county": {
+          "type": "string"
+        },
+        "sub_county": {
+          "type": "string"
+        },
+        "parish": {
+          "type": "string"
+        },
+        "village": {
+          "type": "string"
+        },
+        "street": {
+          "type": "string"
+        },
+        "building": {
+          "type": "string"
+        },
+        "floor": {
+          "type": "string"
+        },
+        "room": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "district",
+        "county",
+        "sub_county",
+        "parish",
+        "village",
+        "street",
+        "building",
+        "floor",
+        "room",
+        "country",
+        "version"
+      ]
+    },
+    "personal_details": {
+      "type": "object",
+      "properties": {
+        "first_name": {
+          "type": "string"
+        },
+        "middle_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "gender": {
+          "type": "string"
+        },
+        "date_of_birth": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "first_name",
+        "middle_name",
+        "last_name",
+        "gender",
+        "date_of_birth"
+      ]
+    },
+    "status": {
+      "type": ["string", "null"]
+    },
+    "country_fields": {
+      "type": "object",
+      "properties": {
+        "nin": {
+          "type": ["string", "null"]
+        },
+        "uganda_id": {
+          "type": ["string", "null"]
+        }
+      },
+      "required": [
+        "nin",
+        "uganda_id"
+      ]
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "files": {
+      "type": "object",
+      "properties": {
+        "ID": {
+          "type": "object",
+          "properties": {
+            "uploaded": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "uploaded"
+          ]
+        },
+        "SELFIE": {
+          "type": "object",
+          "properties": {
+            "uploaded": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "uploaded"
+          ]
+        },
+        "ID_FRONT": {
+          "type": "object",
+          "properties": {
+            "uploaded": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "uploaded"
+          ]
+        },
+        "ID_BACK": {
+          "type": "object",
+          "properties": {
+            "uploaded": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "uploaded"
+          ]
+        }
+      },
+      "required": [
+        "ID",
+        "SELFIE",
+        "ID_FRONT",
+        "ID_BACK"
+      ]
+    },
+    "updated_timestamp": {
+      "type": "number"
+    },
+    "status_updated_timestamp": {
+      "type": ["number", "null"]
+    }
+  },
+  "required": [
+    "address_details",
+    "full_address_details",
+    "personal_details",
+    "status",
+    "country_fields",
+    "user_id",
+    "country",
+    "id",
+    "files",
+    "updated_timestamp",
+    "status_updated_timestamp"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "action_id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["UPLOAD_FILES", "EMAIL_VERIFICATION", "INFORMATIONAL"]
+          },
+          "status": {
+            "type": "string",
+            "enum": ["PENDING", "DECLINED","DONE"]
+          },
+          "declined_reason": {
+            "type": ["null", "string"]
+          },
+          "title": {
+            "type": "string"
+          },
+          "short_description": {
+            "type": "string"
+          },
+          "full_description": {
+            "type": "string"
+          },
+          "note": {
+            "type": ["string", "null"]
+          },
+          "permitted_file_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "permitted_file_postfixes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "max_files_number": {
+            "type": "integer"
+          },
+          "max_file_size": {
+            "type": "integer"
+          },
+          "indicator": {
+            "type": ["string", "null"],
+            "enum": ["SCORE_BOOST", "RECOMMENDED", null]
+          },
+          "requirements": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": ["string", "null"]
+                }
+              },
+              "required": ["title", "description"]
+            }
+          }
+        },
+        "required": [
+          "action_id",
+          "type",
+          "title",
+          "short_description",
+          "full_description",
+          "note",
+          "permitted_file_types",
+          "permitted_file_postfixes",
+          "max_files_number",
+          "max_file_size",
+          "indicator",
+          "requirements"
+        ]
+      }
+    }
+  }
+}

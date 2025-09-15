@@ -1,0 +1,10 @@
+{
+  "loans_input": {
+    "client_id": "{{client_id}}",
+    "loan_id": "{{loan_id}}"
+  },
+  "wallet": {
+    "wallet_id": "{{wallet_id}}",
+    "network": "{{network}}"
+  }
+}

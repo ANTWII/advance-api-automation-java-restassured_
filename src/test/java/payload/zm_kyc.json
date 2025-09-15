@@ -1,0 +1,22 @@
+
+{
+  "id":  "{{id}}",
+  "user_id": "{{user_id}}",
+  "country":"{{country}}",
+  "address_details": {
+    "province": "{{province}}",
+    "district": "{{district}}",
+    "street": "{{street}}"
+  },
+  "personal_details": {
+    "first_name": "{{first_name}}",
+    "middle_name": "{{middle_name}}",
+    "last_name":"{{last_name}}",
+    "gender":"{{gender}}",
+    "date_of_birth": "{{date_of_birth}}"
+  },
+
+  "country_fields": {
+    "national_id":"{{national_id}}"
+  }
+}

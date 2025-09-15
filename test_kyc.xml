@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="KYC API Test Suite">
+    <groups>
+        <run>
+            <include name="smoke"/>
+            <include name="init"/>
+            <include name="kyc"/>
+
+
+
+        </run>
+    </groups>
+
+    <parameter name="environment" value="${ENVIRONMENT}" />
+    <parameter name="country" value="${COUNTRY}" />
+    <parameter name="loanlevel" value="${LOANLEVEL}" />
+
+
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+        <listener class-name="utilities.RetryListener"/>
+        <listener class-name="utilities.LogListener"/>
+        <listener class-name="utilities.BaseConfigListener"/>
+        <listener class-name="utilities.ConsolidatedSlackNotifier"/>
+
+
+    </listeners>
+    <test verbose="2" preserve-order="true" name="KYC API TESTS" >
+        <classes>
+
+            <class name="test.user_management_service.OtpTests"/>
+            <class name="test.user_management_service.QuestionTests"/>
+            <class name="test.user_management_service.DataCollectionTests"/>
+            <class name="test.user_management_service.UsersTests"/>
+            <class name="test.user_management_service.NotificationTests"/>
+            <class name="test.user_management_service.USSDTests"/>
+            <class name="test.user_management_service.KycTests"/>
+
+
+
+        </classes>
+    </test>
+</suite>

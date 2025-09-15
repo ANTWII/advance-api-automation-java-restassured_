@@ -1,0 +1,185 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "number"
+    },
+    "loan_state": {
+      "type": "string"
+    },
+    "active": {
+      "type": "boolean"
+    },
+    "last_modified": {
+      "type": "string"
+    },
+    "total_paid": {
+      "type": "number"
+    },
+    "disbursement_date": {
+      "type": "null"
+    },
+    "status": {
+      "type": "string"
+    },
+    "installments": {
+      "type": "array",
+      "items": [
+        {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "number"
+            },
+            "repayment_date": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            },
+            "payed_late_days": {
+              "type": "integer"
+            },
+            "paid_amount": {
+              "type": "number"
+            },
+            "overdue_charges": {
+              "type": "number"
+            },
+            "paid_overdue_charges": {
+              "type": "number"
+            },
+            "current_amount": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "amount",
+            "repayment_date",
+            "status",
+            "payed_late_days",
+            "paid_amount",
+            "overdue_charges",
+            "paid_overdue_charges",
+            "current_amount"
+          ]
+        }
+      ]
+    },
+    "commitment_fee": {
+      "type": ["number", "null"]
+    },
+    "disbursement_amount": {
+      "type": "number"
+    },
+    "total_to_pay": {
+      "type": "number"
+    },
+    "interest_rate": {
+      "type": "number"
+    },
+    "administration_fee": {
+      "type": "number"
+    },
+    "penalty_fee": {
+      "type": "number"
+    },
+    "penalty_rate": {
+      "type": "number"
+    },
+    "currency": {
+      "type": "object",
+      "properties": {
+        "currency_code": {
+          "type": "string"
+        },
+        "default_fraction_digits": {
+          "type": "integer"
+        },
+        "numeric_code": {
+          "type": "integer"
+        },
+        "numeric_code_as_string": {
+          "type": "string"
+        },
+        "symbol": {
+          "type": "string"
+        },
+        "display_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "currency_code",
+        "default_fraction_digits",
+        "numeric_code",
+        "numeric_code_as_string",
+        "symbol",
+        "display_name"
+      ]
+    },
+    "first_repayment_date": {
+      "type": "string"
+    },
+    "rejection_info": {
+      "type": "null"
+    },
+    "disbursement_transaction_id": {
+      "type": "null"
+    },
+    "current_loan_amount": {
+      "type": "number"
+    },
+    "min_payment_amount": {
+      "type": "number"
+    },
+    "annual_percentage_rate": {
+      "type": ["number"]
+    },
+    "overdue_charges": {
+      "type": "number"
+    },
+    "paid_overdue_charges": {
+      "type": "number"
+    },
+    "product_type": {
+      "type": "string"
+    },
+    "product_name": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "amount",
+    "loan_state",
+    "active",
+    "last_modified",
+    "total_paid",
+    "disbursement_date",
+    "status",
+    "installments",
+    "commitment_fee",
+    "disbursement_amount",
+    "total_to_pay",
+    "interest_rate",
+    "administration_fee",
+    "penalty_fee",
+    "penalty_rate",
+    "currency",
+    "first_repayment_date",
+    "rejection_info",
+    "disbursement_transaction_id",
+    "current_loan_amount",
+    "min_payment_amount",
+    "annual_percentage_rate",
+    "overdue_charges",
+    "paid_overdue_charges",
+    "product_type",
+    "product_name"
+  ]
+}
